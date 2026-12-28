@@ -54,7 +54,7 @@ function card(release) {
   return [head, escape(notes), tail].filter(Boolean).join("\n\n");
 }
 
-export async function reply(text, env) {
+async function reply(text, env) {
   const [first, argument = ""] = text.trim().split(/\s+/);
   const command = first.split("@")[0].toLowerCase();
   if (command === "/help" || command === "/start") return HELP;
