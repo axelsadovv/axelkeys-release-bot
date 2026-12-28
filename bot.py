@@ -19,6 +19,7 @@ from pathlib import Path
 
 REPO = os.environ.get("REPO") or "axelsadovv/Axel-Keys"
 STATE = Path(__file__).with_name("state.json")
+LIST = Path(__file__).with_name("releases.json")
 LIMIT = 4096  # the longest message Telegram takes
 FILES_SHOWN = 20
 STATUS = {"added": "➕", "removed": "➖", "renamed": "🔀"}
@@ -58,6 +59,15 @@ def releases():
     """Published releases, oldest first."""
     found = [r for r in github("releases?per_page=30") if not r["draft"]]
     return sorted(found, key=lambda r: r["published_at"])
+
+
+def publish(found):
+    """The list the commands read. From Cloudflare's shared addresses GitHub's API mostly refuses."""
+    keep = ("name", "tag_name", "html_url", "published_at", "body")
+    data = [{**{k: r[k] for k in keep},
+             "assets": [{k: a[k] for k in ("name", "browser_download_url", "size")} for a in r["assets"]]}
+            for r in found]
+    LIST.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def plain(text):
@@ -177,6 +187,7 @@ def main():
         text = message(all_[-1], all_[-2] if len(all_) > 1 else None)
         return print(text) if mode == "--preview" else send(text)
 
+    publish(all_)
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     if state.get("repo") != REPO:
         # The first run only remembers what is already out, so the group gets no old releases.

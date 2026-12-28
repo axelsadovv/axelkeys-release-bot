@@ -1,6 +1,5 @@
 // Answers the bot's commands at once. Runs as a free Cloudflare Worker: Telegram calls it for every
-// message. Settings (Variables and Secrets): TELEGRAM_TOKEN, TELEGRAM_CHAT, WEBHOOK_SECRET,
-// and optionally REPO and GITHUB_TOKEN.
+// message. Settings (Variables and Secrets): TELEGRAM_TOKEN, TELEGRAM_CHAT, WEBHOOK_SECRET.
 
 const HELP = `Команды:
 /last — последний выпуск
@@ -28,14 +27,14 @@ function plain(text) {
     .trim();
 }
 
-async function releases(env) {
-  const headers = { "User-Agent": "release-bot", Accept: "application/vnd.github+json" };
-  if (env.GITHUB_TOKEN) headers.Authorization = `Bearer ${env.GITHUB_TOKEN}`;
-  const repo = env.REPO || "axelsadovv/Axel-Keys";
-  const r = await fetch(`https://api.github.com/repos/${repo}/releases?per_page=30`, { headers });
+const LIST = "https://raw.githubusercontent.com/axelsadovv/axelkeys-release-bot/main/releases.json";
+
+async function releases() {
+  // Written by the GitHub Actions run every half hour; a plain file has no request limit to speak of.
+  const r = await fetch(LIST, { headers: { "User-Agent": "release-bot" } });
   if (!r.ok) throw new Error(`GitHub ${r.status}`);
   // Newest first.
-  return (await r.json()).filter((x) => !x.draft).sort((a, b) => b.published_at.localeCompare(a.published_at));
+  return (await r.json()).sort((a, b) => b.published_at.localeCompare(a.published_at));
 }
 
 function card(release) {
@@ -59,7 +58,7 @@ async function reply(text, env) {
   const command = first.split("@")[0].toLowerCase();
   if (command === "/help" || command === "/start") return HELP;
   if (!["/last", "/list", "/release"].includes(command)) return null;
-  const all = await releases(env);
+  const all = await releases();
   if (!all.length) return "Выпусков пока нет.";
   if (command === "/last") return card(all[0]);
   if (command === "/list") {
@@ -84,7 +83,8 @@ export default {
     let text;
     try {
       text = await reply(message.text, env);
-    } catch {
+    } catch (error) {
+      console.log(error.message);
       text = "GitHub сейчас не отвечает, попробуйте позже.";
     }
     if (text) {
