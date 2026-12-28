@@ -1,0 +1,366 @@
+[
+ {
+  "name": "Axel Keys 1.8",
+  "tag_name": "v1.8.0",
+  "html_url": "https://github.com/axelsadovv/Axel-Keys/releases/tag/v1.8.0",
+  "published_at": "2026-12-26T18:24:48Z",
+  "body": "Код и модели Axel Keys теперь открыты: программу можно посмотреть, изменить и переобучить под себя.\n\n- Модель и установщик больше не зашифрованы.\n- Обновления приходят с нового адреса.\n\n**Если у вас версия до 1.8,** один раз скачайте `AxelKeysSetup.exe` и запустите поверх старой: сама она не обновится. Настройки и ваши слова останутся.\n\nWindows 10 и 11. Файл не подписан, поэтому Windows может показать предупреждение: «Подробнее» → «Выполнить в любом случае».\n\n[VirusTotal: 0 из 70](https://www.virustotal.com/gui/file/b4f219c076af16c83a21e716ce93ec6589825bcd046df66e33a7e25457e64a9a), 26.12.2026\nSHA-256 `b4f219c076af16c83a21e716ce93ec6589825bcd046df66e33a7e25457e64a9a`\n\nХотите помочь с кодом: [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md)\n",
+  "assets": [
+   {
+    "name": "AxelKeysSetup.exe",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.8.0/AxelKeysSetup.exe",
+    "size": 60278272
+   },
+   {
+    "name": "counts.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.8.0/counts.tsv",
+    "size": 28045890
+   },
+   {
+    "name": "forced.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.8.0/forced.tsv",
+    "size": 722586
+   },
+   {
+    "name": "model.pt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.8.0/model.pt",
+    "size": 222815275
+   },
+   {
+    "name": "valid.txt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.8.0/valid.txt",
+    "size": 39753092
+   },
+   {
+    "name": "vocab.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.8.0/vocab.tsv",
+    "size": 9617576
+   },
+   {
+    "name": "yo.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.8.0/yo.tsv",
+    "size": 2737904
+   }
+  ]
+ },
+ {
+  "name": "Axel Keys 1.9",
+  "tag_name": "v1.9.0",
+  "html_url": "https://github.com/axelsadovv/Axel-Keys/releases/tag/v1.9.0",
+  "published_at": "2026-12-27T18:28:34Z",
+  "body": "Axel Keys теперь есть и для Linux. Улучшено исправление сложных слов.\r\n\r\n**Windows 10 и 11:** `AxelKeysSetup.exe`. С версии 1.8 программа обновится сама. Стоит версия до 1.8? Один раз скачайте и запустите поверх старой, настройки и слова останутся. Файл не подписан, поэтому Windows может показать предупреждение: «Подробнее» → «Выполнить в любом случае».\r\n\r\n**Linux, 64-бит:**\r\n\r\n| Система | Файл |\r\n|---|---|\r\n| Ubuntu 22.04+, Debian 12+, Mint 21+ | `AxelKeys-linux-amd64.deb` |\r\n| Fedora | `AxelKeys-linux-x86_64.rpm` |\r\n| Arch, Manjaro | `AxelKeys-linux-arch.pkg.tar.gz` |\r\n| Другие | `AxelKeys-linux-amd64.tar.gz` |\r\n\r\nПосле установки откройте Axel Keys и нажмите «Включить ввод Linux». Дальше обновляется сама. [Как поставить и где работает](https://github.com/axelsadovv/Axel-Keys/tree/main/linux#readme)\r\n\r\nДля тех, кто переобучает: `model.pt` и словари те же, что в 1.8, модель в 1.9 не менялась.\r\n\r\nSHA-256\r\n- `AxelKeysSetup.exe` `e115d748d91b25652ef001e582b3cb02f8a6287df428ba64fea20df1f2383b77`\r\n- `AxelKeys-linux-amd64.deb` `da2a63b2400192957900fcc4284ab5963a3f5e4338ffc5413d04d3f786fe6bfa`\r\n- `AxelKeys-linux-x86_64.rpm` `143788f9d6dbb162a40765021ca13bdb1be7d7e59f6e3ea41e9514442c4d174e`\r\n- `AxelKeys-linux-arch.pkg.tar.gz` `df0ad4c5b68e34e5fc7d60a09bdf3c7693927c6fe43acbf489990462fdcd183a`\r\n- `AxelKeys-linux-amd64.tar.gz` `d9e261c99a69057e44599028dd30d464adb61aee9c98c53b1f3c5f6a1ed917e9`\r\n\r\nХотите помочь с кодом: [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md)\r\n",
+  "assets": [
+   {
+    "name": "AxelKeys-linux-amd64.deb",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/AxelKeys-linux-amd64.deb",
+    "size": 55674220
+   },
+   {
+    "name": "AxelKeys-linux-amd64.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/AxelKeys-linux-amd64.tar.gz",
+    "size": 68030428
+   },
+   {
+    "name": "AxelKeys-linux-arch.pkg.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/AxelKeys-linux-arch.pkg.tar.gz",
+    "size": 68025643
+   },
+   {
+    "name": "AxelKeys-linux-x86_64.rpm",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/AxelKeys-linux-x86_64.rpm",
+    "size": 59639230
+   },
+   {
+    "name": "AxelKeysSetup.exe",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/AxelKeysSetup.exe",
+    "size": 60298752
+   },
+   {
+    "name": "counts.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/counts.tsv",
+    "size": 28045890
+   },
+   {
+    "name": "forced.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/forced.tsv",
+    "size": 722586
+   },
+   {
+    "name": "model.pt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/model.pt",
+    "size": 222815275
+   },
+   {
+    "name": "valid.txt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/valid.txt",
+    "size": 39753092
+   },
+   {
+    "name": "vocab.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/vocab.tsv",
+    "size": 9617576
+   },
+   {
+    "name": "yo.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.0/yo.tsv",
+    "size": 2737904
+   }
+  ]
+ },
+ {
+  "name": "Axel Keys 1.9.1",
+  "tag_name": "v1.9.1",
+  "html_url": "https://github.com/axelsadovv/Axel-Keys/releases/tag/v1.9.1",
+  "published_at": "2026-12-27T20:53:11Z",
+  "body": "Реже портит верные слова: имена, названия и редкие формы. Исправление теперь работает и в тех системах Linux с Wayland, где 1.9.0 не находила поле ввода (например, Linux Mint 22).\n\n**Windows 10 и 11:** `AxelKeysSetup.exe`. С версии 1.8 программа обновится сама. Стоит версия до 1.8? Один раз скачайте и запустите поверх старой, настройки и слова останутся. Файл не подписан, поэтому Windows может показать предупреждение: «Подробнее» → «Выполнить в любом случае».\n\n**Linux, 64-бит:**\n\n| Система | Файл |\n|---|---|\n| Ubuntu 22.04+, Debian 12+, Mint 21+ | `AxelKeys-linux-amd64.deb` |\n| Fedora | `AxelKeys-linux-x86_64.rpm` |\n| Arch, Manjaro | `AxelKeys-linux-arch.pkg.tar.gz` |\n| Другие | `AxelKeys-linux-amd64.tar.gz` |\n\nПосле установки откройте Axel Keys и нажмите «Включить ввод Linux». Дальше обновляется сама. [Как поставить и где работает](https://github.com/axelsadovv/Axel-Keys/tree/main/linux#readme)\n\nОбщий тест качества: 84,96 из 100, у 1.9.0 было 83,23. Проверить самому: `python tests/exam.py`.\n\nДля тех, кто переобучает: `model.pt` и словари те же, что в 1.9.0, сама модель не менялась.\n\nSHA-256\n- `AxelKeysSetup.exe` `cd4d8b76eee9abe60238bb27ad9d7b86019b496d6c19a897cce212b6a3e15c5f`\n- `AxelKeys-linux-amd64.deb` `df0d8d351d5a4901e8a78e171ff437083e1d2a44557e743d8f3b9a30dfbc0fc5`\n- `AxelKeys-linux-x86_64.rpm` `07f2952975965870018b3790e7ff392f333ad3dd3c21606c7b04c6f826dafadf`\n- `AxelKeys-linux-arch.pkg.tar.gz` `29dc5fcc5d205954c2318ad6e96ec6ad62864547503af2745840f1ee0dc821f3`\n- `AxelKeys-linux-amd64.tar.gz` `2c8b21e4d9c57d062ae2f25be77b3a1a0c452bf5278e4bf2c850e34e16c37260`\n\nХотите помочь с кодом: [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md)\n",
+  "assets": [
+   {
+    "name": "AxelKeys-linux-amd64.deb",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/AxelKeys-linux-amd64.deb",
+    "size": 55668520
+   },
+   {
+    "name": "AxelKeys-linux-amd64.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/AxelKeys-linux-amd64.tar.gz",
+    "size": 68032763
+   },
+   {
+    "name": "AxelKeys-linux-arch.pkg.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/AxelKeys-linux-arch.pkg.tar.gz",
+    "size": 68028011
+   },
+   {
+    "name": "AxelKeys-linux-x86_64.rpm",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/AxelKeys-linux-x86_64.rpm",
+    "size": 59641866
+   },
+   {
+    "name": "AxelKeysSetup.exe",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/AxelKeysSetup.exe",
+    "size": 60302848
+   },
+   {
+    "name": "counts.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/counts.tsv",
+    "size": 28045890
+   },
+   {
+    "name": "forced.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/forced.tsv",
+    "size": 722586
+   },
+   {
+    "name": "model.pt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/model.pt",
+    "size": 222815275
+   },
+   {
+    "name": "valid.txt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/valid.txt",
+    "size": 39753092
+   },
+   {
+    "name": "vocab.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/vocab.tsv",
+    "size": 9617576
+   },
+   {
+    "name": "yo.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.1/yo.tsv",
+    "size": 2737904
+   }
+  ]
+ },
+ {
+  "name": "Axel Keys 1.9.2",
+  "tag_name": "v1.9.2",
+  "html_url": "https://github.com/axelsadovv/Axel-Keys/releases/tag/v1.9.2",
+  "published_at": "2026-12-28T01:22:19Z",
+  "body": "Новое жидкое стекло и своя вкладка для внешнего вида. Настройки разложены по вкладкам, а в Linux теперь то же стекло и те же анимации, что в Windows.\n\n- **Жидкое стекло:** кромка преломляет фон и чуть отливает радугой, середина матовая. Есть виды «Как раньше», «Мягкое» и «Жидкое», стекло можно выключить одним переключателем.\n- **Вкладка «Интерфейс»:** стекло, подсветка у мыши (цвет, яркость, размер), форма и размер, цвета, фон, движение, эффект исправления, качество и нагрузка. Свой вид можно сохранить, переключать и отдать другому файлом.\n- **Настройки по вкладкам:** Главная, Тренировка, Исправление, Клавиши, Звуки, Программы, Интерфейс, Общие.\n- **Без видеокарты** окно рисуется в несколько раз быстрее, а неподвижное окно больше не нагружает компьютер.\n\nСамо исправление в этой версии не менялось: 84,96 из 100 в общем тесте, как у 1.9.1.\n\nДля тех, кто переобучает: `model.pt` и словари те же, что в 1.9.1.\n\n**Windows 10 и 11:** `AxelKeysSetup.exe`. С версии 1.8 программа обновится сама. Стоит версия до 1.8? Один раз скачайте и запустите поверх старой, настройки и слова останутся. Файл не подписан, поэтому Windows может показать предупреждение: «Подробнее» → «Выполнить в любом случае».\n\n**Linux, 64-бит:**\n\n| Система | Файл |\n|---|---|\n| Ubuntu 22.04+, Debian 12+, Mint 21+ | `AxelKeys-linux-amd64.deb` |\n| Fedora | `AxelKeys-linux-x86_64.rpm` |\n| Arch, Manjaro | `AxelKeys-linux-arch.pkg.tar.gz` |\n| Другие | `AxelKeys-linux-amd64.tar.gz` |\n\nПосле установки откройте Axel Keys и нажмите «Включить ввод Linux». Дальше обновляется сама. [Как поставить и где работает](https://github.com/axelsadovv/Axel-Keys/tree/main/linux#readme)\n\nSHA-256\n- `AxelKeysSetup.exe` `a55c5a317d709c5720cc3473b58ede8543c12162e0c47528e12a53d027f59737`\n- `AxelKeys-linux-amd64.deb` `a68b2824211552507e4f99dbc332fcdb1d93b1d0501eee68fe88801e5ea4ff32`\n- `AxelKeys-linux-x86_64.rpm` `95c9ae5444c610c1497cb3748af4212bd5ef81edfaa0bb8dbbc462fd41934b08`\n- `AxelKeys-linux-arch.pkg.tar.gz` `4ce65a7cc05c4f3faafc821b1b9a3dfc494ee127879e4781543c59e2c42e8a20`\n- `AxelKeys-linux-amd64.tar.gz` `24a8d2e1472b8754704d1dd8cd309f6a101f0414964c996fdb31fbf843a2f05b`\n\nХотите помочь с кодом: [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md)\n",
+  "assets": [
+   {
+    "name": "AxelKeys-linux-amd64.deb",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/AxelKeys-linux-amd64.deb",
+    "size": 55758428
+   },
+   {
+    "name": "AxelKeys-linux-amd64.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/AxelKeys-linux-amd64.tar.gz",
+    "size": 68149628
+   },
+   {
+    "name": "AxelKeys-linux-arch.pkg.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/AxelKeys-linux-arch.pkg.tar.gz",
+    "size": 68142078
+   },
+   {
+    "name": "AxelKeys-linux-x86_64.rpm",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/AxelKeys-linux-x86_64.rpm",
+    "size": 59737569
+   },
+   {
+    "name": "AxelKeysSetup.exe",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/AxelKeysSetup.exe",
+    "size": 60523520
+   },
+   {
+    "name": "counts.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/counts.tsv",
+    "size": 28045890
+   },
+   {
+    "name": "forced.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/forced.tsv",
+    "size": 722586
+   },
+   {
+    "name": "model.pt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/model.pt",
+    "size": 222815275
+   },
+   {
+    "name": "valid.txt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/valid.txt",
+    "size": 39753092
+   },
+   {
+    "name": "vocab.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/vocab.tsv",
+    "size": 9617576
+   },
+   {
+    "name": "yo.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.2/yo.tsv",
+    "size": 2737904
+   }
+  ]
+ },
+ {
+  "name": "Axel Keys 1.9.3",
+  "tag_name": "v1.9.3",
+  "html_url": "https://github.com/axelsadovv/Axel-Keys/releases/tag/v1.9.3",
+  "published_at": "2026-12-28T04:49:45Z",
+  "body": "Linux теперь исправляет и в программах GTK4, а всё управление там переехало внутрь окна. В Windows на вкладке «Программы» видны значки программ, а окно стало легче для компьютера.\n\n**Linux**\n- **GTK4** (Ubuntu 26.04, Fedora 45 и другие): пакеты сами ставят нужный модуль IBus. Раньше там ничего не исправлялось.\n- Исправление не замолкает в Firefox и Qt после снятого выделения, ввод сам подключается после перезапуска, в Chrome и Discord работают звуки клавиш и переключение раскладки.\n- Серой полосы внизу окна больше нет: ввод включается на главной и на боковой панели, свой звук на «Звуках», обновление и выход на «Общих». Закрытое окно прячется, исправление продолжает работать.\n- Окно чёткое при 150 и 200 %, есть «Размер интерфейса», язык окна меняется целиком.\n\n**Windows**\n- На вкладке «Программы» рядом с названием виден значок программы.\n- Новые значки у новых разделов.\n- При неподвижном фоне кадр окна рисуется на 20–29 % быстрее, убраны мелкие подвисания. Без видеокарты окно больше не остаётся пустым.\n\nСамо исправление не менялось: 84,96 из 100 в общем тесте, как у 1.9.1 и 1.9.2.\n\nГде проверен ввод в Linux настоящим набором: GTK3 и GTK4 в Ubuntu 26.04 и 22.04, Debian 13, Fedora 45 и Arch, в Debian ещё Qt 6 и Chromium; Wayland GNOME и Sway. В Chromium, Discord и других программах на нём исправляется по одному слову, без учёта соседних. KDE на Wayland не проверен.\n\nДля тех, кто переобучает: `model.pt` и словари те же, что в 1.9.1.\n\n**Windows 10 и 11:** `AxelKeysSetup.exe`. С версии 1.8 программа обновится сама. Стоит версия до 1.8? Один раз скачайте и запустите поверх старой, настройки и слова останутся. Файл не подписан, поэтому Windows может показать предупреждение: «Подробнее» → «Выполнить в любом случае».\n\n**Linux, 64-бит:**\n\n| Система | Файл |\n|---|---|\n| Ubuntu 22.04+, Debian 12+, Mint 21+ | `AxelKeys-linux-amd64.deb` |\n| Fedora | `AxelKeys-linux-x86_64.rpm` |\n| Arch, Manjaro | `AxelKeys-linux-arch.pkg.tar.gz` |\n| Другие | `AxelKeys-linux-amd64.tar.gz` |\n\nПосле установки откройте Axel Keys и включите ввод на главной. Дальше обновляется сама. [Как поставить и где работает](https://github.com/axelsadovv/Axel-Keys/tree/main/linux#readme)\n\nSHA-256\n- `AxelKeysSetup.exe` `831e0c735fad01a7415b1df76859120021ae822c82de6f90dcb009fca81e94f6`\n- `AxelKeys-linux-amd64.deb` `97361fbfdfd3396bd8360153765473b831c6e6de5c42f432d4b0e3f25063ffce`\n- `AxelKeys-linux-x86_64.rpm` `abbc8bd8c75ab88b85f511f3f584133ac67547cb677065eb1175e6f9c7d51dff`\n- `AxelKeys-linux-arch.pkg.tar.gz` `f263f35959fb821c7a6c6beba90e2f830419641f83547452dff89d1a6b11aadf`\n- `AxelKeys-linux-amd64.tar.gz` `3e1dda5b1d4d5826f5cdf065db00406544e1596e90c4af7c426c4e5048cc4d52`\n\nХотите помочь с кодом: [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md)\n",
+  "assets": [
+   {
+    "name": "AxelKeys-linux-amd64.deb",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/AxelKeys-linux-amd64.deb",
+    "size": 55751680
+   },
+   {
+    "name": "AxelKeys-linux-amd64.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/AxelKeys-linux-amd64.tar.gz",
+    "size": 68137154
+   },
+   {
+    "name": "AxelKeys-linux-arch.pkg.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/AxelKeys-linux-arch.pkg.tar.gz",
+    "size": 68130367
+   },
+   {
+    "name": "AxelKeys-linux-x86_64.rpm",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/AxelKeys-linux-x86_64.rpm",
+    "size": 59727645
+   },
+   {
+    "name": "AxelKeysSetup.exe",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/AxelKeysSetup.exe",
+    "size": 60568576
+   },
+   {
+    "name": "counts.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/counts.tsv",
+    "size": 28045890
+   },
+   {
+    "name": "forced.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/forced.tsv",
+    "size": 722586
+   },
+   {
+    "name": "model.pt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/model.pt",
+    "size": 222815275
+   },
+   {
+    "name": "valid.txt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/valid.txt",
+    "size": 39753092
+   },
+   {
+    "name": "vocab.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/vocab.tsv",
+    "size": 9617576
+   },
+   {
+    "name": "yo.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.3/yo.tsv",
+    "size": 2737904
+   }
+  ]
+ },
+ {
+  "name": "Axel Keys 1.9.4",
+  "tag_name": "v1.9.4",
+  "html_url": "https://github.com/axelsadovv/Axel-Keys/releases/tag/v1.9.4",
+  "published_at": "2026-12-28T12:21:21Z",
+  "body": "Axel Keys для Windows теперь работает с Atoll, «динамическим островом» для Windows от Fuwni: островок вверху экрана показывает, что слово исправлено.\n\n**Windows**\n- **Работает с Atoll.** Atoll ставится отдельно: [сайт](https://fuwni.github.io/), [канал](https://t.me/atollisland).\n- Передаётся только число: какого рода было исправление и включена ли помощь. Сам текст не передаётся.\n- Выключить это можно на вкладке «Общие».\n- **Для других программ:** правила подключения в [INTEGRATIONS.md](https://github.com/axelsadovv/Axel-Keys/blob/main/INTEGRATIONS.md).\n\nСамо исправление не менялось: 84,96 из 100 в общем тесте, как у 1.9.1, 1.9.2 и 1.9.3.\n\n**Linux** без изменений: в выпуске те же файлы 1.9.3.\n\nДля тех, кто переобучает: `model.pt` и словари те же, что в 1.9.1.\n\n**Windows 10 и 11:** `AxelKeysSetup.exe`. С версии 1.8 программа обновится сама. Стоит версия до 1.8? Один раз скачайте и запустите поверх старой, настройки и слова останутся. Файл не подписан, поэтому Windows может показать предупреждение: «Подробнее» → «Выполнить в любом случае».\n\n**Linux, 64-бит:**\n\n| Система | Файл |\n|---|---|\n| Ubuntu 22.04+, Debian 12+, Mint 21+ | `AxelKeys-linux-amd64.deb` |\n| Fedora | `AxelKeys-linux-x86_64.rpm` |\n| Arch, Manjaro | `AxelKeys-linux-arch.pkg.tar.gz` |\n| Другие | `AxelKeys-linux-amd64.tar.gz` |\n\nПосле установки откройте Axel Keys и включите ввод на главной. Дальше обновляется сама. [Как поставить и где работает](https://github.com/axelsadovv/Axel-Keys/tree/main/linux#readme)\n\nSHA-256\n- `AxelKeysSetup.exe` `170396dee84a4a90282f8748cdf5bd3d896f7650c49c49b433ed39ffbae1e16f`\n- `AxelKeys-linux-amd64.deb` `97361fbfdfd3396bd8360153765473b831c6e6de5c42f432d4b0e3f25063ffce`\n- `AxelKeys-linux-x86_64.rpm` `abbc8bd8c75ab88b85f511f3f584133ac67547cb677065eb1175e6f9c7d51dff`\n- `AxelKeys-linux-arch.pkg.tar.gz` `f263f35959fb821c7a6c6beba90e2f830419641f83547452dff89d1a6b11aadf`\n- `AxelKeys-linux-amd64.tar.gz` `3e1dda5b1d4d5826f5cdf065db00406544e1596e90c4af7c426c4e5048cc4d52`\n\nХотите помочь с кодом: [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md)\n",
+  "assets": [
+   {
+    "name": "AxelKeys-linux-amd64.deb",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/AxelKeys-linux-amd64.deb",
+    "size": 55751680
+   },
+   {
+    "name": "AxelKeys-linux-amd64.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/AxelKeys-linux-amd64.tar.gz",
+    "size": 68137154
+   },
+   {
+    "name": "AxelKeys-linux-arch.pkg.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/AxelKeys-linux-arch.pkg.tar.gz",
+    "size": 68130367
+   },
+   {
+    "name": "AxelKeys-linux-x86_64.rpm",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/AxelKeys-linux-x86_64.rpm",
+    "size": 59727645
+   },
+   {
+    "name": "AxelKeysSetup.exe",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/AxelKeysSetup.exe",
+    "size": 60571136
+   },
+   {
+    "name": "counts.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/counts.tsv",
+    "size": 28045890
+   },
+   {
+    "name": "forced.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/forced.tsv",
+    "size": 722586
+   },
+   {
+    "name": "model.pt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/model.pt",
+    "size": 222815275
+   },
+   {
+    "name": "valid.txt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/valid.txt",
+    "size": 39753092
+   },
+   {
+    "name": "vocab.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/vocab.tsv",
+    "size": 9617576
+   },
+   {
+    "name": "yo.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.4/yo.tsv",
+    "size": 2737904
+   }
+  ]
+ }
+]
