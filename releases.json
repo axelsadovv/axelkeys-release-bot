@@ -362,5 +362,69 @@
     "size": 2737904
    }
   ]
+ },
+ {
+  "name": "Axel Keys 1.9.5",
+  "tag_name": "v1.9.5",
+  "html_url": "https://github.com/axelsadovv/Axel-Keys/releases/tag/v1.9.5",
+  "published_at": "2026-12-29T21:31:27Z",
+  "body": "Axel Keys 1.9.5: лучше с английским и реже зря меняет раскладку. Три правки предложил Helix611 (#2, #3, #4).\n\n**Windows и Linux**\n- Английская опечатка перепроверяется по следующему слову: «He is saing money» → «He is saving money».\n- Реже зря меняет раскладку по трём буквам в начале строки. Личные слова переключаются как раньше.\n- Новая настройка «Английская грамматика» на вкладке «Исправление», по умолчанию выключена: a apple → an apple, their is → there is.\n\nОбщий тест: 85,29 из 100 против 84,96 у 1.9.4, испорченных верных слов столько же (16).\n\n**Для участников и партнёров**\n- Все тесты открыты, одна команда `python tests/all.py`. Правило приёма в [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md).\n- Интеграции, коллаборации, движок и модель: только с разрешения автора, через [Telegram-канал](https://t.me/AxelTech9). [INTEGRATIONS.md](https://github.com/axelsadovv/Axel-Keys/blob/main/INTEGRATIONS.md)\n\n**Windows 10 и 11:** `AxelKeysSetup.exe`. С версии 1.8 программа обновится сама. Стоит версия до 1.8? Один раз скачайте и запустите поверх старой, настройки и слова останутся. Файл не подписан, поэтому Windows может показать предупреждение: «Подробнее» → «Выполнить в любом случае».\n\n**Linux, 64-бит:**\n\n| Система | Файл |\n|---|---|\n| Ubuntu 22.04+, Debian 12+, Mint 21+ | `AxelKeys-linux-amd64.deb` |\n| Fedora | `AxelKeys-linux-x86_64.rpm` |\n| Arch, Manjaro | `AxelKeys-linux-arch.pkg.tar.gz` |\n| Другие | `AxelKeys-linux-amd64.tar.gz` |\n\nДля тех, кто переобучает: `model.pt` и словари те же, что в 1.9.1.\n\nSHA-256\n- `AxelKeysSetup.exe` `0f176a7b7fb7aedc2ac1fd2f4ad563c0b2f321c4eceb058641e649cf607b8ba0`\n- `AxelKeys-linux-amd64.deb` `ac567fb3a3177294cdf4a4828f946d8fc833d9ad512c6a1baa615721ca2b8675`\n- `AxelKeys-linux-x86_64.rpm` `751c493cb65c9a8ed07b53aba3ca5459cbf58dc4e7161eb302812ad03ebe6df0`\n- `AxelKeys-linux-arch.pkg.tar.gz` `936005d544e3f51f2a105bf1768a00a6a84c68080c9ba3f862bad3679605acea`\n- `AxelKeys-linux-amd64.tar.gz` `1d91aacc9c25e950c3167afce0ff6521a716705967445b7eeaee08944c89b82b`\n\nХотите помочь с кодом: [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md)\n",
+  "assets": [
+   {
+    "name": "AxelKeys-linux-amd64.deb",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/AxelKeys-linux-amd64.deb",
+    "size": 55776364
+   },
+   {
+    "name": "AxelKeys-linux-amd64.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/AxelKeys-linux-amd64.tar.gz",
+    "size": 68143294
+   },
+   {
+    "name": "AxelKeys-linux-arch.pkg.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/AxelKeys-linux-arch.pkg.tar.gz",
+    "size": 68135296
+   },
+   {
+    "name": "AxelKeys-linux-x86_64.rpm",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/AxelKeys-linux-x86_64.rpm",
+    "size": 59732213
+   },
+   {
+    "name": "AxelKeysSetup.exe",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/AxelKeysSetup.exe",
+    "size": 60574720
+   },
+   {
+    "name": "counts.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/counts.tsv",
+    "size": 28045890
+   },
+   {
+    "name": "forced.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/forced.tsv",
+    "size": 722586
+   },
+   {
+    "name": "model.pt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/model.pt",
+    "size": 222815275
+   },
+   {
+    "name": "valid.txt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/valid.txt",
+    "size": 39753092
+   },
+   {
+    "name": "vocab.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/vocab.tsv",
+    "size": 9617576
+   },
+   {
+    "name": "yo.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.5/yo.tsv",
+    "size": 2737904
+   }
+  ]
  }
 ]
