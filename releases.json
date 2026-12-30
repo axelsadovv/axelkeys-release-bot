@@ -426,5 +426,69 @@
     "size": 2737904
    }
   ]
+ },
+ {
+  "name": "Axel Keys 1.9.6",
+  "tag_name": "v1.9.6",
+  "html_url": "https://github.com/axelsadovv/Axel-Keys/releases/tag/v1.9.6",
+  "published_at": "2026-12-30T21:58:35Z",
+  "body": "Axel Keys 1.9.6: исправлен сбой на «все равно».\r\n\r\n**Windows и Linux**\r\n- После обновления на кнопке «Что нового?» горит красная точка, пока список не откроют.\r\n- Исправление больше не срывается, если между «все» и «равно» попали лишние пробелы. Исправление предложил qpwqp069-sys (#10).\r\n\r\nОбщий тест: 85,29 из 100, как у 1.9.5.\r\n\r\n**Для тех, кто обучает модель**\r\n- Helix611 (#8): обучение можно продолжить после остановки, сохраняются метрики. Описание в [train/TRAINING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/train/TRAINING.md).\r\n\r\n**Windows 10 и 11:** `AxelKeysSetup.exe`. С версии 1.8 программа обновится сама. Стоит версия до 1.8? Один раз скачайте и запустите поверх старой, настройки и слова останутся. Файл не подписан, поэтому Windows может показать предупреждение: «Подробнее» → «Выполнить в любом случае».\r\n\r\n**Linux, 64-бит:**\r\n\r\n| Система | Файл |\r\n|---|---|\r\n| Ubuntu 22.04+, Debian 12+, Mint 21+ | `AxelKeys-linux-amd64.deb` |\r\n| Fedora | `AxelKeys-linux-x86_64.rpm` |\r\n| Arch, Manjaro | `AxelKeys-linux-arch.pkg.tar.gz` |\r\n| Другие | `AxelKeys-linux-amd64.tar.gz` |\r\n\r\nДля тех, кто переобучает: `model.pt` и словари те же, что в 1.9.1.\r\n\r\nSHA-256\r\n- `AxelKeysSetup.exe` `5ff9296fab6e3bfec7bdb349abe6bca7d612ebb08bc95e0497db8364b7a1cce6`\r\n- `AxelKeys-linux-amd64.deb` `e6708962352ba1768f1a321555dad77009b823df48af53eff2ec63e9254c7c56`\r\n- `AxelKeys-linux-x86_64.rpm` `a3a4e1ee3162e0f7819fa7bc140fb92a6b65f6e0e5b774bcf6ce83442e14cb9f`\r\n- `AxelKeys-linux-arch.pkg.tar.gz` `54a3fc21d9211a32e0ac29c34cafdf5e35686ead6a8d244ddff9366e697d35b8`\r\n- `AxelKeys-linux-amd64.tar.gz` `c321a315679ae2899c1181e5b35b0b699babffacad94a3764a8eb61ca3d1fbaa`\r\n\r\nХотите помочь с кодом: [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md)\r\n",
+  "assets": [
+   {
+    "name": "AxelKeys-linux-amd64.deb",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/AxelKeys-linux-amd64.deb",
+    "size": 55783444
+   },
+   {
+    "name": "AxelKeys-linux-amd64.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/AxelKeys-linux-amd64.tar.gz",
+    "size": 68144137
+   },
+   {
+    "name": "AxelKeys-linux-arch.pkg.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/AxelKeys-linux-arch.pkg.tar.gz",
+    "size": 68135021
+   },
+   {
+    "name": "AxelKeys-linux-x86_64.rpm",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/AxelKeys-linux-x86_64.rpm",
+    "size": 59731801
+   },
+   {
+    "name": "AxelKeysSetup.exe",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/AxelKeysSetup.exe",
+    "size": 60576768
+   },
+   {
+    "name": "counts.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/counts.tsv",
+    "size": 28045890
+   },
+   {
+    "name": "forced.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/forced.tsv",
+    "size": 722586
+   },
+   {
+    "name": "model.pt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/model.pt",
+    "size": 222815275
+   },
+   {
+    "name": "valid.txt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/valid.txt",
+    "size": 39753092
+   },
+   {
+    "name": "vocab.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/vocab.tsv",
+    "size": 9617576
+   },
+   {
+    "name": "yo.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.6/yo.tsv",
+    "size": 2737904
+   }
+  ]
  }
 ]
