@@ -490,5 +490,69 @@
     "size": 2737904
    }
   ]
+ },
+ {
+  "name": "Axel Keys 1.9.7",
+  "tag_name": "v1.9.7",
+  "html_url": "https://github.com/axelsadovv/Axel-Keys/releases/tag/v1.9.7",
+  "published_at": "2027-01-01T17:38:21Z",
+  "body": "Axel Keys 1.9.7: окно не зависает, меньше сбоев в начале слова.\n\n**Windows**\n- Окно не зависает на пару секунд при первом открытии вкладки «Программы».\n- Не задваивает первую букву слова («пПривет»), если начало прошло мимо программы.\n- Реже пропускает первое слово, когда поле ввода меняется прямо во время набора.\n- Зависшая чужая программа больше не мешает исправлять в остальных. Основа исправления от qpwqp069-sys (#14).\n- После смены окна ничего не исправляется, пока новое поле не проверено. Исправление предложил qpwqp069-sys (#13).\n- Окно не ждёт записи настроек, открытия ссылок и папок. Неудачное тихое обновление не открывает окно само.\n- Без видеокарты окно плавнее на компьютерах с 4–6 потоками.\n\n**Windows и Linux**\n- Оторванная пробелом буква возвращается в слово: «п ривет» → «привет».\n- Тренировка «Свой текст» не застревает на «•», эмодзи и других знаках, которых нет на клавиатуре. За другими окнами тренировка не грузит процессор.\n- Тренировка печати и фоновое обучение не могут заблокировать друг друга. Исправление предложил qpwqp069-sys (#12).\n- Переключатель «Сама облегчать графику» назван понятнее: «Упрощать фон при тормозах».\n\n**Linux**\n- Переключение раскладки больше не выключает ввод само по себе.\n- После сбоя окна или ввода программа перезапускается сама.\n- Стекло плавнее: не теряются кадры, а на компьютерах с 4–6 потоками рисуется заметно быстрее. Свёрнутое окно на Wayland не рисует фон впустую.\n- Долгая перерисовка после смены масштаба не закрывает программу.\n\nОбщий тест: 85,29 из 100, как у 1.9.6.\n\n**Windows 10 и 11:** `AxelKeysSetup.exe`. С версии 1.8 программа обновится сама. Стоит версия до 1.8? Один раз скачайте и запустите поверх старой, настройки и слова останутся. Файл не подписан, поэтому Windows может показать предупреждение: «Подробнее» → «Выполнить в любом случае».\n\n**Linux, 64-бит:**\n\n| Система | Файл |\n|---|---|\n| Ubuntu 22.04+, Debian 12+, Mint 21+ | `AxelKeys-linux-amd64.deb` |\n| Fedora | `AxelKeys-linux-x86_64.rpm` |\n| Arch, Manjaro | `AxelKeys-linux-arch.pkg.tar.gz` |\n| Другие | `AxelKeys-linux-amd64.tar.gz` |\n\nДля тех, кто переобучает: `model.pt` и словари те же, что в 1.9.1.\n\nSHA-256\n- `AxelKeysSetup.exe` `ea3c518f934d7823ea22ecace51dced8c51fa787494225a674022e8c15d9a90e`\n- `AxelKeys-linux-amd64.deb` `cedefd2d4ab0116550692ccc4dda8afd4059317e61707733f76ae1ed747824ab`\n- `AxelKeys-linux-x86_64.rpm` `b6a0805ecb07364e4fb895f7f0c742f95fd7ece8d1c17b470755214167ac5280`\n- `AxelKeys-linux-arch.pkg.tar.gz` `c23e1e04bf364fbc77f81689adb24cdfa21104dcbbe5c996b8e4247509972dc8`\n- `AxelKeys-linux-amd64.tar.gz` `231a82924dad7f2e7d187e0b3dc9d14932ecb523cd95d3372ce50e6c2ece9efe`\n\nХотите помочь с кодом: [CONTRIBUTING.md](https://github.com/axelsadovv/Axel-Keys/blob/main/CONTRIBUTING.md)\n",
+  "assets": [
+   {
+    "name": "AxelKeys-linux-amd64.deb",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/AxelKeys-linux-amd64.deb",
+    "size": 55754984
+   },
+   {
+    "name": "AxelKeys-linux-amd64.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/AxelKeys-linux-amd64.tar.gz",
+    "size": 68146519
+   },
+   {
+    "name": "AxelKeys-linux-arch.pkg.tar.gz",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/AxelKeys-linux-arch.pkg.tar.gz",
+    "size": 68136610
+   },
+   {
+    "name": "AxelKeys-linux-x86_64.rpm",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/AxelKeys-linux-x86_64.rpm",
+    "size": 59733773
+   },
+   {
+    "name": "AxelKeysSetup.exe",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/AxelKeysSetup.exe",
+    "size": 60583424
+   },
+   {
+    "name": "counts.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/counts.tsv",
+    "size": 28045890
+   },
+   {
+    "name": "forced.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/forced.tsv",
+    "size": 722586
+   },
+   {
+    "name": "model.pt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/model.pt",
+    "size": 222815275
+   },
+   {
+    "name": "valid.txt",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/valid.txt",
+    "size": 39753092
+   },
+   {
+    "name": "vocab.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/vocab.tsv",
+    "size": 9617576
+   },
+   {
+    "name": "yo.tsv",
+    "browser_download_url": "https://github.com/axelsadovv/Axel-Keys/releases/download/v1.9.7/yo.tsv",
+    "size": 2737904
+   }
+  ]
  }
 ]
